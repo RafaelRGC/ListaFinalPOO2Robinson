@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Rafael-PC\\OneDrive\\Desktop\\TrabalhoPOO Robinson\\Quest\u00E3o7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{34FBE38A-0DAA-451F-94CE-461C40C2F6C6}|Quest\u00E3o7.csproj|c:\\users\\rafael-pc\\onedrive\\desktop\\trabalhopoo robinson\\quest\u00E3o7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34FBE38A-0DAA-451F-94CE-461C40C2F6C6}|Quest\u00E3o7.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34FBE38A-0DAA-451F-94CE-461C40C2F6C6}|Quest\u00E3o7.csproj|c:\\users\\rafael-pc\\onedrive\\desktop\\trabalhopoo robinson\\quest\u00E3o7\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34FBE38A-0DAA-451F-94CE-461C40C2F6C6}|Quest\u00E3o7.csproj|solutionrelative:cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael-PC\\OneDrive\\Desktop\\TrabalhoPOO Robinson\\Quest\u00E3o7\\Cliente.cs",
+              "RelativeDocumentMoniker": "Cliente.cs",
+              "ToolTip": "C:\\Users\\Rafael-PC\\OneDrive\\Desktop\\TrabalhoPOO Robinson\\Quest\u00E3o7\\Cliente.cs",
+              "RelativeToolTip": "Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T10:52:51.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael-PC\\OneDrive\\Desktop\\TrabalhoPOO Robinson\\Quest\u00E3o7\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Rafael-PC\\OneDrive\\Desktop\\TrabalhoPOO Robinson\\Quest\u00E3o7\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T10:52:38.849Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Rafael-PC\\OneDrive\\Desktop\\TrabalhoPOO Robinson\\Quest\u00E3o 2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A22BF7D3-310D-4DF2-A9EE-64EB5CB454D5}|Quest\u00E3o 2.csproj|c:\\users\\rafael-pc\\onedrive\\desktop\\trabalhopoo robinson\\quest\u00E3o 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A22BF7D3-310D-4DF2-A9EE-64EB5CB454D5}|Quest\u00E3o 2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A22BF7D3-310D-4DF2-A9EE-64EB5CB454D5}|Quest\u00E3o 2.csproj|c:\\users\\rafael-pc\\onedrive\\desktop\\trabalhopoo robinson\\quest\u00E3o 2\\pagamentocart\u00E3ocredito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A22BF7D3-310D-4DF2-A9EE-64EB5CB454D5}|Quest\u00E3o 2.csproj|solutionrelative:pagamentocart\u00E3ocredito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A22BF7D3-310D-4DF2-A9EE-64EB5CB454D5}|Quest\u00E3o 2.csproj|c:\\users\\rafael-pc\\onedrive\\desktop\\trabalhopoo robinson\\quest\u00E3o 2\\pagamentopix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A22BF7D3-310D-4DF2-A9EE-64EB5CB454D5}|Quest\u00E3o 2.csproj|solutionrelative:pagamentopix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A22BF7D3-310D-4DF2-A9EE-64EB5CB454D5}|Quest\u00E3o 2.csproj|c:\\users\\rafael-pc\\onedrive\\desktop\\trabalhopoo robinson\\quest\u00E3o 2\\pagamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A22BF7D3-310D-4DF2-A9EE-64EB5CB454D5}|Quest\u00E3o 2.csproj|solutionrelative:pagamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PagamentoCart\u00E3oCredito.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael-PC\\OneDrive\\Desktop\\TrabalhoPOO Robinson\\Quest\u00E3o 2\\PagamentoCart\u00E3oCredito.cs",
+              "RelativeDocumentMoniker": "PagamentoCart\u00E3oCredito.cs",
+              "ToolTip": "C:\\Users\\Rafael-PC\\OneDrive\\Desktop\\TrabalhoPOO Robinson\\Quest\u00E3o 2\\PagamentoCart\u00E3oCredito.cs",
+              "RelativeToolTip": "PagamentoCart\u00E3oCredito.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAmwCUAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T10:20:53.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PagamentoPIX.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael-PC\\OneDrive\\Desktop\\TrabalhoPOO Robinson\\Quest\u00E3o 2\\PagamentoPIX.cs",
+              "RelativeDocumentMoniker": "PagamentoPIX.cs",
+              "ToolTip": "C:\\Users\\Rafael-PC\\OneDrive\\Desktop\\TrabalhoPOO Robinson\\Quest\u00E3o 2\\PagamentoPIX.cs",
+              "RelativeToolTip": "PagamentoPIX.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwBgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T10:11:16.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Pagamento.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael-PC\\OneDrive\\Desktop\\TrabalhoPOO Robinson\\Quest\u00E3o 2\\Pagamento.cs",
+              "RelativeDocumentMoniker": "Pagamento.cs",
+              "ToolTip": "C:\\Users\\Rafael-PC\\OneDrive\\Desktop\\TrabalhoPOO Robinson\\Quest\u00E3o 2\\Pagamento.cs",
+              "RelativeToolTip": "Pagamento.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T10:04:57.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael-PC\\OneDrive\\Desktop\\TrabalhoPOO Robinson\\Quest\u00E3o 2\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Rafael-PC\\OneDrive\\Desktop\\TrabalhoPOO Robinson\\Quest\u00E3o 2\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T10:04:30.872Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
